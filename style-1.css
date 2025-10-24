@@ -1,0 +1,29 @@
+h1 {
+  text-align: center;
+  color: rgb(180, 50, 120);
+  font-family: Arial, sans-serif;
+}
+
+p::first-letter {
+  font-size: 40px;
+  color: red;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+p::first-line {
+  color: blue;
+  font-style: italic;
+}
+
+/* Bonus paragraph style */
+p:last-of-type::first-letter {
+  color: green;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+p:last-of-type::first-line {
+  color: purple;
+  font-style: italic;
+}
